@@ -5437,7 +5437,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &90482140
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5451,8 +5451,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   index: 0
-  isPassed: 0
   manager: {fileID: 0}
+  type: 0
 --- !u!65 &90482141
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -5665,7 +5665,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &115560532
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5679,8 +5679,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   index: 0
-  isPassed: 0
   manager: {fileID: 0}
+  type: 0
 --- !u!65 &115560533
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -11313,7 +11313,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &332305600
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11327,8 +11327,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   index: 0
-  isPassed: 0
   manager: {fileID: 0}
+  type: 0
 --- !u!65 &332305601
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -32324,7 +32324,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &511372527
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -32337,21 +32337,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 31875114cb89578498bd4d7833a09463, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  checkpoints:
-  - {fileID: 866431329}
-  - {fileID: 332305600}
-  - {fileID: 748292613}
-  - {fileID: 1648400982}
-  - {fileID: 90482140}
-  - {fileID: 1382916297}
-  - {fileID: 1309671570}
-  - {fileID: 1797360735}
-  - {fileID: 1712728336}
-  - {fileID: 115560532}
-  - {fileID: 1312646463}
-  - {fileID: 967213969}
-  - {fileID: 1886522605}
-  - {fileID: 1573042833}
+  mainCheckpoints: []
+  auxiliaryCheckpoints: []
   goalCheckpoint: {fileID: 1992304008}
 --- !u!4 &511372528
 Transform:
@@ -37985,7 +37972,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &748292613
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -37999,8 +37986,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   index: 0
-  isPassed: 0
   manager: {fileID: 0}
+  type: 0
 --- !u!65 &748292614
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -38503,7 +38490,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &866431329
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -38517,8 +38504,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   index: 0
-  isPassed: 0
   manager: {fileID: 0}
+  type: 0
 --- !u!65 &866431330
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -43769,7 +43756,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &967213969
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -43783,8 +43770,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   index: 0
-  isPassed: 0
   manager: {fileID: 0}
+  type: 0
 --- !u!65 &967213970
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -54824,7 +54811,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1309671570
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -54838,8 +54825,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   index: 0
-  isPassed: 0
   manager: {fileID: 0}
+  type: 0
 --- !u!65 &1309671571
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -54893,7 +54880,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1312646463
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -54907,8 +54894,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   index: 0
-  isPassed: 0
   manager: {fileID: 0}
+  type: 0
 --- !u!65 &1312646464
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -54996,7 +54983,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1382916297
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -55010,8 +54997,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   index: 0
-  isPassed: 0
   manager: {fileID: 0}
+  type: 0
 --- !u!65 &1382916298
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -65452,7 +65439,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1573042833
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -65466,8 +65453,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   index: 0
-  isPassed: 0
   manager: {fileID: 0}
+  type: 0
 --- !u!65 &1573042834
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -65521,7 +65508,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1648400982
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -65535,8 +65522,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   index: 0
-  isPassed: 0
   manager: {fileID: 0}
+  type: 0
 --- !u!65 &1648400983
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -70562,7 +70549,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1712728336
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -70576,8 +70563,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   index: 0
-  isPassed: 0
   manager: {fileID: 0}
+  type: 0
 --- !u!65 &1712728337
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -75683,7 +75670,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1797360735
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -75697,8 +75684,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   index: 0
-  isPassed: 0
   manager: {fileID: 0}
+  type: 0
 --- !u!65 &1797360736
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -75863,7 +75850,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1886522605
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -75877,8 +75864,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   index: 0
-  isPassed: 0
   manager: {fileID: 0}
+  type: 0
 --- !u!65 &1886522606
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -76265,8 +76252,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eaa674e97f0a45747bb77a3b74099d6e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  currentMain: -1
+  currentAuxiliary: -1
+  lapsCompleted: 0
+  checkpointManager: {fileID: 0}
   settings: {fileID: 11400000, guid: fed1b82fead303b4aafa11ca80a7a27b, type: 2}
-  showDebugVariables: 0
+  showDebugVariables: 1
   timeScale: 0
   speed: 0
   currentSpeed: 0
@@ -76562,8 +76553,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d8f2beb8220c4d148b164f263e0279d0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  lapsCompleted: 0
-  checkpointManager: {fileID: 511372527}
 --- !u!4 &2100082254
 Transform:
   m_ObjectHideFlags: 0
