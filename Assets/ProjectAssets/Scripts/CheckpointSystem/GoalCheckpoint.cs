@@ -1,24 +1,33 @@
 using UnityEngine;
 
-public class GoalCheckpoint : MonoBehaviour
+public class GoalCheckpoint : Checkpoint
 {
-    [SerializeField] private CheckpointManager manager;
-    public CheckpointManager Manager
-    {
-        get
-        {
-            return manager;
-        }
-        set
-        {
-            manager = value;
-        }
-    }
     private void OnTriggerEnter(Collider other)
     {
         if (other.tag == "Player" || other.tag == "AI")
         {
-            manager.CheckGoal(other.gameObject);
+            // Subir al objeto padre desde el objeto colisionado
+            Transform parent = other.transform.parent;
+
+            if (parent != null)
+            {
+                Transform childTransform = parent.GetChild(0);
+                RaceTracker raceTracker = childTransform.GetComponent<RaceTracker>();
+
+                if (raceTracker != null)
+                {
+
+                    manager.CheckGoal(raceTracker.gameObject);
+                }
+                else
+                {
+                    Debug.Log("RaceTracker no encontrado entre los hijos del padre.");
+                }
+            }
+            else
+            {
+                Debug.Log("El objeto colisionado no tiene un padre en la jerarquía.");
+            }
         }
     }
 }
